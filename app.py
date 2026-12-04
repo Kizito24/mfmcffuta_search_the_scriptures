@@ -35,7 +35,7 @@ HUBS = [
             "to share love, kindness, and respect 🙇🏾.\n"
             "God bless 🙏"
         ),
-        "whatsapp": "https://chat.whatsapp.com/Cdf0FcUylNG8yQpiERGweO?mode=ac_t",
+        "whatsapp": "https://chat.whatsapp.com/HBTRcdFoTU3E2jb1NLw4Q2?s=sh&p=i&iam=2",
         "theme": {"color": "info", "icon": "bi-lightbulb-fill"}
     },
     {
@@ -50,7 +50,7 @@ HUBS = [
             "to share love, kindness, and respect 🙇🏾.\n"
             "God bless 🙏"
         ),
-        "whatsapp": "https://chat.whatsapp.com/ImkpsadXk8LDsxicZCYwLk?mode=ac_t",
+        "whatsapp": "https://chat.whatsapp.com/KAnY5v7mcW164aL5lQpCB5?s=sh&p=i&iam=2",
         "theme": {"color": "success", "icon": "bi-shield-check"}
     },
     {
@@ -65,7 +65,7 @@ HUBS = [
             "to share love, kindness, and respect 🙇🏾.\n"
             "God bless 🙏"
         ),
-        "whatsapp": "https://chat.whatsapp.com/H2mbJkUKVKQK1hoouSld6z?mode=ac_t",
+        "whatsapp": "https://chat.whatsapp.com/LbEQG1jhgwUGWZUar4COLf?s=sh&p=i&iam=2",
         "theme": {"color": "warning", "icon": "bi-trophy-fill"}
     },
     {
@@ -80,7 +80,7 @@ HUBS = [
             "to share love, kindness, and respect 🙇🏾.\n"
             "God bless 🙏"
         ),
-        "whatsapp": "https://chat.whatsapp.com/HQLaTWBGw642zU0tpMaDXH?mode=ac_t",
+        "whatsapp": "https://chat.whatsapp.com/BQhtaQ2NDZJFbdcuKhjrVv?s=sh&p=i&iam=2",
         "theme": {"color": "warning", "icon": "bi-lightning-fill"}
     },
     {
@@ -95,7 +95,7 @@ HUBS = [
             "to share love, kindness, and respect 🙇🏾.\n"
             "God bless 🙏"
         ),
-        "whatsapp": "https://chat.whatsapp.com/KLyC1rZGQmE36r3pMQiJgw?mode=ac_t",
+        "whatsapp": "https://chat.whatsapp.com/F0DTJM82Q666Nv8jNmKmxz?s=sh&p=i&iam=2",
         "theme": {"color": "danger", "icon": "bi-award-fill"}
     }
 ]
