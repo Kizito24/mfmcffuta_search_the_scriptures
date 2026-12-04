@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-
-=======
->>>>>>> parent of a3453f5 (Last one)
 from flask import Flask, render_template, request, jsonify
 from flask_pymongo import PyMongo
 from dotenv import load_dotenv
@@ -21,7 +17,7 @@ if not app.config["MONGO_URI"]:
 
 mongo = PyMongo(app)
 db = mongo.cx["hub_assignments"]
-nano app.pyassignments_col = db["assignments"]
+assignments_col = db["assignments"]
 
 GENERATION_NAME = "The True Worshippers Generation"
 
@@ -29,7 +25,6 @@ GENERATION_NAME = "The True Worshippers Generation"
 HUBS = [
     {
         "name": "Hub of Wisdom",
-<<<<<<< HEAD
         "description": (
             "Welcome to the Hub of Wisdom Family 🙏🏼\n\n"
             "We are excited to have you on board! Our hub is dedicated to "
@@ -41,15 +36,10 @@ HUBS = [
             "God bless 🙏"
         ),
         "whatsapp": "https://chat.whatsapp.com/Cdf0FcUylNG8yQpiERGweO?mode=ac_t",
-=======
-        "description": "Welcome to the Hub of Wisdom Family 🙏🏼\n\nWe are excited to have you on board! Our hub is dedicated to nurturing your spiritual growth and fostering a community of love, support, and encouragement.\n\nOur anchor scripture is Proverbs 4:7. And we believe it will inspire and guide you.\nAs you fellowship with your hub members, remember to share love, kindness, and respect 🙇🏾.\nGod bless 🙏",
-        "whatsapp": "https://wa.me/xxxxxxxxxx1",
->>>>>>> parent of a3453f5 (Last one)
         "theme": {"color": "info", "icon": "bi-lightbulb-fill"}
     },
     {
         "name": "Hub of Righteousness",
-<<<<<<< HEAD
         "description": (
             "Welcome to the Hub of Righteousness Family 🙏🏼\n\n"
             "We are excited to have you on board! Our hub is dedicated to "
@@ -61,15 +51,10 @@ HUBS = [
             "God bless 🙏"
         ),
         "whatsapp": "https://chat.whatsapp.com/ImkpsadXk8LDsxicZCYwLk?mode=ac_t",
-=======
-        "description": "Welcome to the Hub of Righteousness Family 🙏🏼\n\nWe are excited to have you on board! Our hub is dedicated to nurturing your spiritual growth and fostering a community of love, support, and encouragement.\n\nOur anchor scripture is Malachi 4:2. And we believe it will inspire and guide you.\nAs you fellowship with your hub members, remember to share love, kindness, and respect 🙇🏾.\nGod bless 🙏",
-        "whatsapp": "https://wa.me/xxxxxxxxxx2",
->>>>>>> parent of a3453f5 (Last one)
         "theme": {"color": "success", "icon": "bi-shield-check"}
     },
     {
         "name": "Hub of Greatness",
-<<<<<<< HEAD
         "description": (
             "Welcome to the Hub of Greatness Family 🙏🏼\n\n"
             "We are excited to have you on board! Our hub is dedicated to "
@@ -81,15 +66,10 @@ HUBS = [
             "God bless 🙏"
         ),
         "whatsapp": "https://chat.whatsapp.com/H2mbJkUKVKQK1hoouSld6z?mode=ac_t",
-=======
-        "description": "Welcome to the Hub of Greatness Family 🙏🏼\n\nWe are excited to have you on board! Our hub is dedicated to nurturing your spiritual growth and fostering a community of love, support, and encouragement.\n\nOur anchor scripture is Genesis 12:2. And we believe it will inspire and guide you.\nAs you fellowship with your hub members, remember to share love, kindness, and respect 🙇🏾.\nGod bless 🙏",
-        "whatsapp": "https://wa.me/xxxxxxxxxx3",
->>>>>>> parent of a3453f5 (Last one)
         "theme": {"color": "warning", "icon": "bi-trophy-fill"}
     },
     {
         "name": "Hub of the Mighty",
-<<<<<<< HEAD
         "description": (
             "Welcome to the Hub of the Mighty Family 🙏🏼\n\n"
             "We are excited to have you on board! Our hub is dedicated to "
@@ -101,15 +81,10 @@ HUBS = [
             "God bless 🙏"
         ),
         "whatsapp": "https://chat.whatsapp.com/HQLaTWBGw642zU0tpMaDXH?mode=ac_t",
-=======
-        "description": "Welcome to the Hub of the Mighty Family 🙏🏼\n\nWe are excited to have you on board! Our hub is dedicated to nurturing your spiritual growth and fostering a community of love, support, and encouragement.\n\nOur anchor scripture is Judges 6:12. And we believe it will inspire and guide you.\nAs you fellowship with your hub members, remember to share love, kindness, and respect 🙇🏾.\nGod bless 🙏",
-        "whatsapp": "https://wa.me/xxxxxxxxxx4",
->>>>>>> parent of a3453f5 (Last one)
         "theme": {"color": "warning", "icon": "bi-lightning-fill"}
     },
     {
         "name": "The Overcomers Hub",
-<<<<<<< HEAD
         "description": (
             "Welcome to the Overcomers Family 🙏🏼\n\n"
             "We are excited to have you on board! Our hub is dedicated to "
@@ -121,10 +96,6 @@ HUBS = [
             "God bless 🙏"
         ),
         "whatsapp": "https://chat.whatsapp.com/KLyC1rZGQmE36r3pMQiJgw?mode=ac_t",
-=======
-        "description": "Welcome to the Overcomers Family 🙏🏼\n\nWe are excited to have you on board! Our hub is dedicated to nurturing your spiritual growth and fostering a community of love, support, and encouragement.\n\nOur anchor scripture is 1 John 4:4. And we believe it will inspire and guide you.\nAs you fellowship with your hub members, remember to share love, kindness, and respect 🙇🏾.\nGod bless 🙏",
-        "whatsapp": "https://wa.me/xxxxxxxxxx5",
->>>>>>> parent of a3453f5 (Last one)
         "theme": {"color": "danger", "icon": "bi-award-fill"}
     }
 ]
